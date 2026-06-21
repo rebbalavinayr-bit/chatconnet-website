@@ -1,0 +1,6 @@
+{
+  "name": "ChatConnect",
+  "description": "A modern static multi-page portfolio and interactive chat simulator for ChatConnect, a one-to-one chat application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
